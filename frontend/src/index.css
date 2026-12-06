@@ -1,0 +1,47 @@
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML */
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f8f9fc;
+  color: #1e293b;
+}
+
+/* React Root */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
